@@ -1,4 +1,4 @@
-# bb-plugin-project-picker
+# Project Picker
 
 A BB plugin that opens a project picker on Cmd+N. Pick a project and BB opens
 its new-thread screen with the prompt focused.
@@ -43,3 +43,10 @@ bb plugin install .
 
 After editing sources, run `bb plugin reload project-picker`, or
 `bb plugin dev` to rebuild and reload on every save.
+
+## More BB plugins by Jonathan M.
+
+- [Shelves](https://github.com/Jonathanm10/bb-plugin-shelves): a sidebar with Working, Active and Settled shelves, snooze, and automatic settling.
+- [Machine Balance](https://github.com/Jonathanm10/bb-plugin-machine-balance): starts each new thread on the connected machine with the most free CPU and memory.
+- [Hunch](https://github.com/Jonathanm10/bb-plugin-hunch): predicts your next prompt from a fork of the thread's own session.
+- [Thread On Branch](https://github.com/Jonathanm10/bb-plugin-thread-on-branch): adds "New thread on `<branch>`" to every thread menu.
